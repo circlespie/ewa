@@ -1,5 +1,4 @@
 ---
-
 layout: course
 title: "MATH 112: Calculus II"
 description: "Recitation instruction for Calculus II."

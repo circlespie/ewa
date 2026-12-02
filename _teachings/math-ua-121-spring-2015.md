@@ -1,5 +1,4 @@
 ---
-
 layout: course
 title: "MATH-UA 121: Calculus I"
 description: "Recitation instruction for Calculus I."

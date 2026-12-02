@@ -1,5 +1,4 @@
 ---
-
 layout: course
 title: "MATH 111: Calculus I"
 description: "Recitation instruction for Calculus I."

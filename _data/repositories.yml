@@ -1,8 +1,20 @@
 github_users: []
 
-repo_description_lines_max: 2
-
 github_repos:
   - circlespie/qbx-symbol-calculus
   - circlespie/alias-geometry-fourier-sampling
   - circlespie/convolution_quadrature
+
+repo_details:
+  circlespie/qbx-symbol-calculus:
+    title: QBX Symbol Calculus
+    description: Code, figures, and verification checks for the paper on two-sided quadrature by expansion and boundary integral operator stability.
+    paper: https://arxiv.org/abs/2612.00652
+  circlespie/alias-geometry-fourier-sampling:
+    title: Alias Geometry and Fourier Sampling
+    description: Reproducible experiments and figures for the paper on aliasing and density compensation in perturbed Fourier sampling.
+    paper: https://arxiv.org/abs/2611.02379
+  circlespie/convolution_quadrature:
+    title: Convolution Quadrature for Wave Scattering
+    description: A Julia solver for time- and frequency-domain wave scattering using convolution quadrature and Nyström boundary integral methods.
+    paper: https://arxiv.org/abs/2111.06829

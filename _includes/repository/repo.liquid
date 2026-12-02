@@ -1,12 +1,18 @@
 {% assign repo_url = include.repository | split: '/' %}
+{% assign details = site.data.repositories.repo_details[include.repository] %}
 
 <div class="repo p-2">
   <div class="card h-100">
     <div class="card-body">
       <h3 class="card-title h5">
-        <a href="https://github.com/{{ include.repository }}">{{ repo_url[1] | escape }}</a>
+        <a href="https://github.com/{{ include.repository }}">{{ details.title | default: repo_url[1] | escape }}</a>
       </h3>
-      <p class="card-text mb-0">{{ repo_url[0] | escape }}</p>
+      {% if details.description %}
+        <p class="card-text">{{ details.description | escape }}</p>
+      {% endif %}
+      {% if details.paper %}
+        <p class="card-text mb-0"><a href="{{ details.paper }}">Read the paper</a></p>
+      {% endif %}
     </div>
   </div>
 </div>

@@ -1,5 +1,4 @@
 ---
-
 layout: course
 title: "MATH 110: University Mathematics B II"
 description: "Recitation instruction for University Mathematics B II."

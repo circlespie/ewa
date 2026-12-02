@@ -1,5 +1,4 @@
 ---
-
 layout: course
 title: "MATH-UA.0009: Algebra and Calculus"
 description: "Algebra and calculus for undergraduates, with weekly assignments and exams."
