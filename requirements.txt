@@ -1,4 +1,4 @@
 nbconvert
 pyyaml
-rendercv[full]
+-r assets/rendercv/requirements.txt
 scholarly
